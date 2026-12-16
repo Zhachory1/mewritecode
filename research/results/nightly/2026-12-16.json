@@ -22,7 +22,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 317,
+      "duration_ms": 322,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-12907.json"
       ]
@@ -32,7 +32,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 294,
+      "duration_ms": 292,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-13033.json"
       ]
@@ -42,7 +42,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 201,
+      "duration_ms": 327,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-13236.json"
       ]
@@ -52,7 +52,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 310,
+      "duration_ms": 267,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-13398.json"
       ]
@@ -62,7 +62,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 294,
+      "duration_ms": 295,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-13453.json"
       ]
@@ -72,7 +72,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 291,
+      "duration_ms": 285,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-13579.json"
       ]
@@ -82,7 +82,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 291,
+      "duration_ms": 207,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-13977.json"
       ]
@@ -92,7 +92,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 298,
+      "duration_ms": 289,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14096.json"
       ]
@@ -102,7 +102,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 302,
+      "duration_ms": 297,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14182.json"
       ]
@@ -112,7 +112,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 277,
+      "duration_ms": 274,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14309.json"
       ]
@@ -122,7 +122,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 290,
+      "duration_ms": 279,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14365.json"
       ]
@@ -132,7 +132,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 303,
+      "duration_ms": 292,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14369.json"
       ]
@@ -142,7 +142,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 281,
+      "duration_ms": 220,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14508.json"
       ]
@@ -152,7 +152,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 226,
+      "duration_ms": 252,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14539.json"
       ]
@@ -162,7 +162,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 282,
+      "duration_ms": 293,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14598.json"
       ]
@@ -172,7 +172,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 237,
+      "duration_ms": 276,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-14995.json"
       ]
@@ -182,7 +182,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 274,
+      "duration_ms": 276,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-7166.json"
       ]
@@ -192,7 +192,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 282,
+      "duration_ms": 273,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-7336.json"
       ]
@@ -202,7 +202,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 280,
+      "duration_ms": 269,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-7606.json"
       ]
@@ -212,7 +212,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 282,
+      "duration_ms": 268,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-7671.json"
       ]
@@ -222,7 +222,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 205,
+      "duration_ms": 270,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-8707.json"
       ]
@@ -232,7 +232,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 280,
+      "duration_ms": 278,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/astropy__astropy-8872.json"
       ]
@@ -242,7 +242,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 364,
+      "duration_ms": 366,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-10097.json"
       ]
@@ -252,7 +252,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 372,
+      "duration_ms": 369,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-10554.json"
       ]
@@ -262,7 +262,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 337,
+      "duration_ms": 374,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-10880.json"
       ]
@@ -272,7 +272,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 233,
+      "duration_ms": 370,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-10914.json"
       ]
@@ -282,7 +282,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 242,
+      "duration_ms": 375,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-10973.json"
       ]
@@ -292,7 +292,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 374,
+      "duration_ms": 373,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-10999.json"
       ]
@@ -302,7 +302,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 376,
+      "duration_ms": 369,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11066.json"
       ]
@@ -312,7 +312,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 372,
+      "duration_ms": 371,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11087.json"
       ]
@@ -322,7 +322,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 319,
+      "duration_ms": 252,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11095.json"
       ]
@@ -332,7 +332,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 297,
+      "duration_ms": 371,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11099.json"
       ]
@@ -342,7 +342,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 374,
+      "duration_ms": 365,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11119.json"
       ]
@@ -352,7 +352,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 376,
+      "duration_ms": 270,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11133.json"
       ]
@@ -362,7 +362,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 373,
+      "duration_ms": 375,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11138.json"
       ]
@@ -372,7 +372,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 374,
+      "duration_ms": 369,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11141.json"
       ]
@@ -382,7 +382,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 310,
+      "duration_ms": 371,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11149.json"
       ]
@@ -392,7 +392,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 372,
+      "duration_ms": 370,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11163.json"
       ]
@@ -402,7 +402,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 373,
+      "duration_ms": 370,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11179.json"
       ]
@@ -412,7 +412,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 373,
+      "duration_ms": 372,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11206.json"
       ]
@@ -422,7 +422,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 367,
+      "duration_ms": 338,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11211.json"
       ]
@@ -432,7 +432,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 334,
+      "duration_ms": 368,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11239.json"
       ]
@@ -442,7 +442,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 281,
+      "duration_ms": 372,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11265.json"
       ]
@@ -462,7 +462,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 372,
+      "duration_ms": 367,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11292.json"
       ]
@@ -472,7 +472,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 372,
+      "duration_ms": 313,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11299.json"
       ]
@@ -482,7 +482,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 323,
+      "duration_ms": 238,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11333.json"
       ]
@@ -492,7 +492,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 372,
+      "duration_ms": 369,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11400.json"
       ]
@@ -502,7 +502,7 @@
       "resolved": false,
       "attempts": 1,
       "dollars_spent": 0,
-      "duration_ms": 375,
+      "duration_ms": 369,
       "traces": [
         "/home/runner/work/mewritecode/mewritecode/research/results/traces/django__django-11433.json"
       ]
